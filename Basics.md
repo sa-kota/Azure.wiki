@@ -18,15 +18,19 @@
 
 ## Azure Services
 ### Compute
-- VM (VM Scale Sets)
+- VM
+- VM Scale Sets (To deploy and manage a set of identical VMs)
 - Azure Kubernetes Services
 - Azure Container Instances
 - Azure Service Fabric
-- Azure Batch
-- Azure Functions
+- Azure Batch (Enables large-scale parallel and high-performance computing (HPC) batch jobs with the ability to scale to tens/hundreds/thousands of VMs)
+- Azure Functions (Server less)
+  - Durable Functions (To Execute stateful workflows)
+  - Azure Logic Apps (To Execute stateless workflows)
+- Windows Virtual Desktop (desktop and application virtualization service that runs on the cloud. System for team)
 
 ### Network
-- Azure Virtual Network
+- Azure Virtual Network (Enables communicate within azure resources, with users on the internet, and with your on-premises client computers)
 - Azure Load Balancer
 - Azure Application Gateway
 - Azure VPN Gateway
@@ -34,21 +38,22 @@
 - Azure CDN
 - Azure DDoS Protection
 - Azure Traffic Manager
-- Azure Express Route
+- Azure Express Route (Private ethernet connection b/w on-premises and co-located Microsoft cloud datacenter)
 - Azure Network Watcher
 - Azure Firewall
 - Azure Virtual WAN
 
 ### Storage
-- Azure Blob Storage
-- Azure File Storage
+- Disk storage (For Virtual Machines)
+- Azure Blob Storage (Object Storage - massive amounts of data)
+- Azure File Storage (File Share)
 - Azure Queue Storage
-- Azure Table Storage
+- Azure Table Storage (Semi Structured Data storage)
 
 ### Database
-- Azure Cosmos DB
-- Azure SQL Database
-- SQL Server on Virtual Machines
+- Azure Cosmos DB (globally distributed, multi-model database service)
+- Azure SQL Database (PaaS -  It handles most of the database management functions, such as upgrading, patching, backups, and monitoring, without user involvement)
+- SQL Server on Virtual Machines / Azure SQL Managed Instance (PaaS - same as on premises, east to migrate)
 - Azure Database for MySQL
 - Azure Database for PostgreSQL
 - Azure Database for MariaDB
@@ -57,7 +62,7 @@
 - Azure Cache for Redis
 
 ### Web
-- Azure App Service
+- Azure App Service (Enables you to build and host web apps, background jobs, mobile back-ends, and RESTful APIs)
 - Azure Notification Hubs
 - Azure API Management
 - Azure Cognitive Search
@@ -74,15 +79,19 @@
 - Azure HD Insight
 - Azure Databricks
 
-### AI
-- Azure Machine Learning Service
-- Azure Machine Learning Studio
+### AI (Azure Machine Learning Service/ Studio)
+- Azure Machine Learning
+- Azure Cognitive Services
+- Azure Bot Service
 
 ### DevOps
 - Azure DevOps
 - Azure DevTest Labs
 
-
+## Monitoring
+- Azure Advisor (Evaluates your Azure resources and makes recommendations to help improve reliability, security, and performance, achieve operational excellence, and reduce cost)
+- Azure Monitor (A platform for collecting, analyzing, visualizing, and potentially taking action based on the metric and logging data from your entire Azure and on-premises environment)
+- Azure Service Health ( view of the health of the Azure services, regions, and resources you rely on.  ex: status.azure.com)
 
 
 
