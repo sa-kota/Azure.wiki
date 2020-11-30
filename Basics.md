@@ -93,7 +93,15 @@
 - Azure Monitor (A platform for collecting, analyzing, visualizing, and potentially taking action based on the metric and logging data from your entire Azure and on-premises environment)
 - Azure Service Health ( view of the health of the Azure services, regions, and resources you rely on.  ex: status.azure.com)
 
-
+## Features
+### Security
+- Azure Security Center (A monitoring service that provides visibility of your security posture across all of your services, both on Azure and on-premises. The term security posture refers to cybersecurity policies and controls, as well as how well you can predict, prevent, and respond to security threats)
+- Azure Sentinel
+- Azure Key Vault
+### Network Security
+- Azure Firewall
+- Azure DDoS Protection
+- Network Security Group
 
 
 
