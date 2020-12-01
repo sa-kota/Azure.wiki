@@ -102,7 +102,19 @@
 - Azure Firewall
 - Azure DDoS Protection
 - Network Security Group
-
-
-
+### Secure Access
+- Azure AD
+- Multifactor / Conditional Access
+### Governance
+- Cloud Governance Strategy
+- Azure Role Based Access Control (RBAC)
+- Resource Locks
+- Azure Policy
+- Azure  Blueprints
+- Microsoft Privacy Statement, the Online Services Terms, and the Data Protection Addendum, Azure Trust Center
+### Costing
+- Azure TCO Calculator (Total Cost of Ownership) (for migration cost analysis)
+- Azure Pricing Calculator (for each individual resource)
+### SLA
+- Individual Resource SLA, Composite SLA
 
