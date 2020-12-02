@@ -35,28 +35,30 @@
 - Azure Application Gateway (load balances, SSL termination, Auto scaling, Session Affinity, Web Application Firewall - WAF)
 - Azure VPN Gateway (Connecting on-premises to azure datacenter through internet Ex: Site-to-site VPN, Point-to-site VPN)
 - Azure DNS
-- Azure CDN (distributed network servers, cached data, point-of-presence [several servers compared to datacenters, also partnership with akamai, verizon], Dynamic Site Acceleration - for dynamic content )
+- Azure CDN (distributed network servers, cached data, point-of- [several servers compared  datacenters, also partnership  akamai, verizon], Dynamic Site Acceleration - for dynamic content )
 - Azure DDoS Protection
 - Azure Traffic Manager
 - Azure Express Route (Private ethernet connection b/w on-premises  -located Microsoft cloud datacenter)
 - Azure Network Watcher
 - Azure Firewall
 - Azure Virtual WAN
-- Network Security Group (Control inbound/outbound communication to VMs)
+- Network Security Group (Control inbound/outbound communication  VMs)
 
 ### Storage
-- Disk storage (For Virtual Machines)
-- Azure Blob Storage (Object Storage - massive amounts of data)
-- Azure File Storage (File Share)
+- Disk storage (For Virtual Machines) (unstructured)
+- Azure Blob Storage (Object Storage - massive amounts of data) (unstructured)
+- Azure File Storage (File Share) (unstructured)
 - Azure Queue Storage
 - Azure Table Storage (Semi Structured Data storage)
+- Axure Data Box / Azure Data Box Heavy
+- Azure archive storage
 
 ### Database
-- Azure Cosmos DB (globally distributed, multi-model database service)
-- Azure SQL Database (PaaS -  It handles most of the database management functions, such as upgrading, patching, backups, and monitoring, without user involvement)
-- SQL Server on Virtual Machines / Azure SQL Managed Instance (PaaS -  as on premises, east  migrate)
-- Azure Database for MySQL
-- Azure Database for PostgreSQL
+- Azure Cosmos DB (globally distributed, multi-model database service) (semi-structured)
+- Azure SQL Database (PaaS -  It handles most of the database management functions, such as upgrading, patching, backups, and monitoring, without user involvement) (structured)
+- SQL Server on Virtual Machines / Azure SQL Managed Instance (PaaS -  as on premises, east  migrate) (structured)
+- Azure Database for MySQL (semi-structured)
+- Azure Database for PostgreSQL (semi-structured)
 - Azure Database for MariaDB
 - Azure Synapse Analytics
 - Azure Database Migration Service
@@ -86,7 +88,7 @@
 - Azure Bot Service
 
 ### DevOps
-- Azure DevOps
+- Azure DevOps (Kanban, Pipeline, Repos, Test Plan, Artifacts, DevTest Labs)
 - Azure DevTest Labs
 
 ## Monitoring
@@ -118,4 +120,13 @@
 - Azure Pricing Calculator (for each individual resource)
 ### SLA
 - Individual Resource SLA, Composite SLA
-
+### Application Integration Services
+- Azure notification hub
+- Azure Logic Apps
+- Azure Service Bus
+- Azure API Apps
+- Azure API Management
+- Azure Queue Storage
+### Rest
+- Azure SignalR service
+- Azure Resource Manager (Infrastructure as Code - IAC)
