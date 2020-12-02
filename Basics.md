@@ -45,16 +45,16 @@
 - Network Security Group (Control inbound/outbound communication  VMs)
 
 ### Storage
-- Disk storage (For Virtual Machines) (unstructured)
-- Azure Blob Storage (Object Storage - massive amounts of data) (unstructured)
-- Azure File Storage (File Share) (unstructured)
+- Disk storage (For Virtual Machines) (page blob)
+- Azure Blob Storage (Object Storage - massive amounts of data) (unstructured) (Block blob, Append Blob, Page Blob)
+- Azure File Storage (File Share) (unstructured) (supports SMB protocol - makes it to be attached to VMs as a network drive)
 - Azure Queue Storage
 - Azure Table Storage (Semi Structured Data storage)
 - Axure Data Box / Azure Data Box Heavy
-- Azure archive storage
+- Azure archive storage (subset of blob storage)
 
 ### Database
-- Azure Cosmos DB (globally distributed, multi-model database service) (semi-structured)
+- Azure Cosmos DB (globally distributed, multi-model database service) (semi-structured) (Document DB - SQL API, Mongo DB | Key-Value DB - Azure Table Storage| Graph DB - Gremlin | Column Family DB - Cassandra)
 - Azure SQL Database (PaaS -  It handles most of the database management functions, such as upgrading, patching, backups, and monitoring, without user involvement) (structured)
 - SQL Server on Virtual Machines / Azure SQL Managed Instance (PaaS -  as on premises, east  migrate) (structured)
 - Azure Database for MySQL (semi-structured)
