@@ -27,15 +27,15 @@
 - Azure Functions (Server )
   - Durable Functions ( Execute stateful workflows)
   - Azure Logic Apps ( Execute stateless workflows)
-- Windows Virtual Desktop (desktop  application virtualization service that runs on the cloud.  for team)
+- Windows Virtual Desktop (full desktop for users)
 
 ### Network
 - Azure Virtual Network (Enables communicate  azure resources,  users on the internet,   your on-premises client computers)
-- Azure Load Balancer (Balances the load b/w VMs - based on resource availability)
+- Azure Load Balancer (Balances the load b/w VMs -  on resource availability)
 - Azure Application Gateway (load balances, SSL termination, Auto scaling, Session Affinity, Web Application Firewall - WAF)
-- Azure VPN Gateway (Connecting on-prem to azure datacenter Ex: Site-to-site VPN, Point-to-site VPN)
+- Azure VPN Gateway (Connecting on-premises to azure datacenter through internet Ex: Site-to-site VPN, Point-to-site VPN)
 - Azure DNS
-- Azure CDN
+- Azure CDN (distributed network servers, cached data, point-of-presence [several servers compared to datacenters, also partnership with akamai, verizon], Dynamic Site Acceleration - for dynamic content )
 - Azure DDoS Protection
 - Azure Traffic Manager
 - Azure Express Route (Private ethernet connection b/w on-premises  -located Microsoft cloud datacenter)
