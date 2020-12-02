@@ -19,29 +19,30 @@
 ## Azure Services
 ### Compute
 - VM
-- VM Scale Sets (To deploy and manage a set of identical VMs)
+- VM Scale Sets (To deploy  manage a set of identical VMs)
 - Azure Kubernetes Services
 - Azure Container Instances
 - Azure Service Fabric
-- Azure Batch (Enables large-scale parallel and high-performance computing (HPC) batch jobs with the ability to scale to tens/hundreds/thousands of VMs)
-- Azure Functions (Server less)
-  - Durable Functions (To Execute stateful workflows)
-  - Azure Logic Apps (To Execute stateless workflows)
-- Windows Virtual Desktop (desktop and application virtualization service that runs on the cloud. System for team)
+- Azure Batch (Enables large-scale parallel  high-performance computing (HPC) batch jobs  the ability  scale  tens/hundreds/thousands of VMs)
+- Azure Functions (Server )
+  - Durable Functions ( Execute stateful workflows)
+  - Azure Logic Apps ( Execute stateless workflows)
+- Windows Virtual Desktop (desktop  application virtualization service that runs on the cloud.  for team)
 
 ### Network
-- Azure Virtual Network (Enables communicate within azure resources, with users on the internet, and with your on-premises client computers)
-- Azure Load Balancer
-- Azure Application Gateway
-- Azure VPN Gateway
+- Azure Virtual Network (Enables communicate  azure resources,  users on the internet,   your on-premises client computers)
+- Azure Load Balancer (Balances the load b/w VMs - based on resource availability)
+- Azure Application Gateway (load balances, SSL termination, Auto scaling, Session Affinity, Web Application Firewall - WAF)
+- Azure VPN Gateway (Connecting on-prem to azure datacenter Ex: Site-to-site VPN, Point-to-site VPN)
 - Azure DNS
 - Azure CDN
 - Azure DDoS Protection
 - Azure Traffic Manager
-- Azure Express Route (Private ethernet connection b/w on-premises and co-located Microsoft cloud datacenter)
+- Azure Express Route (Private ethernet connection b/w on-premises  -located Microsoft cloud datacenter)
 - Azure Network Watcher
 - Azure Firewall
 - Azure Virtual WAN
+- Network Security Group (Control inbound/outbound communication to VMs)
 
 ### Storage
 - Disk storage (For Virtual Machines)
@@ -53,7 +54,7 @@
 ### Database
 - Azure Cosmos DB (globally distributed, multi-model database service)
 - Azure SQL Database (PaaS -  It handles most of the database management functions, such as upgrading, patching, backups, and monitoring, without user involvement)
-- SQL Server on Virtual Machines / Azure SQL Managed Instance (PaaS - same as on premises, east to migrate)
+- SQL Server on Virtual Machines / Azure SQL Managed Instance (PaaS -  as on premises, east  migrate)
 - Azure Database for MySQL
 - Azure Database for PostgreSQL
 - Azure Database for MariaDB
@@ -62,7 +63,7 @@
 - Azure Cache for Redis
 
 ### Web
-- Azure App Service (Enables you to build and host web apps, background jobs, mobile back-ends, and RESTful APIs)
+- Azure App Service (Enables you  build  host web apps, background jobs, mobile back-ends,  RESTful APIs)
 - Azure Notification Hubs
 - Azure API Management
 - Azure Cognitive Search
@@ -89,13 +90,13 @@
 - Azure DevTest Labs
 
 ## Monitoring
-- Azure Advisor (Evaluates your Azure resources and makes recommendations to help improve reliability, security, and performance, achieve operational excellence, and reduce cost)
-- Azure Monitor (A platform for collecting, analyzing, visualizing, and potentially taking action based on the metric and logging data from your entire Azure and on-premises environment)
-- Azure Service Health ( view of the health of the Azure services, regions, and resources you rely on.  ex: status.azure.com)
+- Azure Advisor (Evaluates your Azure resources  makes recommendations  help improve reliability, security,  performance, achieve operational excellence,  reduce cost)
+- Azure Monitor (A platform for collecting, analyzing, visualizing,  potentially taking action  on the metric  logging data from your entire Azure  on-premises environment)
+- Azure Service Health ( view of the health of the Azure services, regions,  resources you rely on.  ex: status.azure.com)
 
 ## Features
 ### Security
-- Azure Security Center (A monitoring service that provides visibility of your security posture across all of your services, both on Azure and on-premises. The term security posture refers to cybersecurity policies and controls, as well as how well you can predict, prevent, and respond to security threats)
+- Azure Security  (A monitoring service that provides visibility of your security posture across all of your services, both on Azure  on-premises. The term security posture refers  cybersecurity policies  controls, as well as how well you can predict, prevent,  respond  security threats)
 - Azure Sentinel
 - Azure Key Vault
 ### Network Security
@@ -107,11 +108,11 @@
 - Multifactor / Conditional Access
 ### Governance
 - Cloud Governance Strategy
-- Azure Role Based Access Control (RBAC)
+- Azure Role  Access Control (RBAC)
 - Resource Locks
 - Azure Policy
 - Azure  Blueprints
-- Microsoft Privacy Statement, the Online Services Terms, and the Data Protection Addendum, Azure Trust Center
+- Microsoft Privacy Statement, the Online Services Terms,  the Data Protection Addendum, Azure Trust 
 ### Costing
 - Azure TCO Calculator (Total Cost of Ownership) (for migration cost analysis)
 - Azure Pricing Calculator (for each individual resource)
