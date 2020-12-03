@@ -104,7 +104,7 @@
 ### Network Security
 - Azure Firewall
 - Azure DDoS Protection
-- Network Security Group
+- Network Security Group (inbound/outbound - can be attached to subnets and network cards) (can be linked to multiple resources)
 ### Secure Access
 - Azure AD
 - Multifactor / Conditional Access
