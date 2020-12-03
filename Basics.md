@@ -102,9 +102,11 @@
 - Azure Sentinel
 - Azure Key Vault
 ### Network Security
-- Azure Firewall
+- Azure Firewall (protects access to virtual networks)
 - Azure DDoS Protection
+- User Defined Routes (allow us to override azure's default system routes) (inspect traffic using virtual appliance)
 - Network Security Group (inbound/outbound - can be attached to subnets and network cards) (can be linked to multiple resources as long as the region matches)
+  - Application Security Group (used in NSGs) 
 ### Secure Access
 - Azure AD
 - Multifactor / Conditional Access
