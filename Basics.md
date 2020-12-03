@@ -112,8 +112,9 @@
 - Cloud Governance Strategy
 - Azure Role  Access Control (RBAC)
 - Resource Locks
-- Azure Policy
-- Azure  Blueprints
+- Azure Policy (a rule that can be applied to a resource/group/subscription)
+- Azure Initiative (Group of policies that can be applied as above)
+- Azure  Blueprints (blueprint to create ARM templates, Role based access controls and policies) (versioned and applied on the deployed resources)
 - Microsoft Privacy Statement, the Online Services Terms,  the Data Protection Addendum, Azure Trust 
 ### Costing
 - Azure TCO Calculator (Total Cost of Ownership) (for migration cost analysis)
