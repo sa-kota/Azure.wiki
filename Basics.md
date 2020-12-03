@@ -110,7 +110,7 @@
 - Multifactor / Conditional Access
 ### Governance
 - Cloud Governance Strategy
-- Azure Role  Access Control (RBAC)
+- Azure Role  Access Control (RBAC) (general - administrator, contributor, reader)
 - Resource Locks
 - Azure Policy (a rule that can be applied to a resource/group/subscription)
 - Azure Initiative (Group of policies that can be applied as above)
