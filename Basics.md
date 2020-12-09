@@ -1,7 +1,7 @@
 ## Cloud Computing Advantages
-- Scalability
+- Scalability (scale up/down, scale in/out)
 - High Availability
-- Elasticity
+- Elasticity (auto scaling based on conditions)
 - Agility
 - Geo-distribution
 - Disaster Recovery
@@ -74,7 +74,7 @@
 
 ### IOT
 - IoT Central
-- Azure IoT Hub
+- Azure IoT Hub (way to communicate b/w cloud and device - d2c/c2d)
 - IoT Edge
 
 ### Big Data
