@@ -73,9 +73,10 @@
 - Azure SignalR Service
 
 ### IOT
-- IoT Central
-- Azure IoT Hub (way to communicate b/w cloud and device - d2c/c2d)
-- IoT Edge
+- IoT Central (customized IOT solution with IoT hub, event hub/ service bus, storage, portal etc..)
+- Azure IoT Hub (2way communication b/w cloud and device - d2c/c2d)
+  - Azure event grid (designed to process events not data - can have logics)
+- IoT Edge (deployment of models in IOT devices) (run logic on device) (can still send data)
 
 ### Big Data
 - Azure Synapse Analytics
@@ -125,6 +126,7 @@
 - Individual Resource SLA, Composite SLA
 ### Application Integration Services
 - Azure notification hub
+- Azure event hub (1way communication, takes in data)
 - Azure Logic Apps
 - Azure Service Bus
 - Azure API Apps
